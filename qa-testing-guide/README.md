@@ -4,7 +4,6 @@
 Want to explore more about QA Testing, Manual Testing, Automation, API Testing, and real-world projects?
 I’ve created a dedicated YouTube series covering QA concepts, tools, frameworks, and hands-on tutorials.
 
-YouTube Channel: https://www.youtube.com/@QAMap
 ---
 
 ## Overview
@@ -200,7 +199,7 @@ Portfolio-strengthening projects:
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/aeshamangukiya/qa-testing-guide.git
+   git clone https://github.com/sachinGirish/qa/qa-testing-guide.git
    ```
 
 2. **Explore by Modules**
@@ -253,14 +252,6 @@ Grow it over time by adding **new tools, projects, and real-life examples**.
 - Please fork the repo and submit **pull requests**.  
 - Follow **naming conventions** and add **descriptive markdown** for new files.
 
----
-
-
-## Contact & Credits
-- Maintained by: Aesha Mangukiya
-- Email: aeshamangukiya1@gmail.com
-- GitHub: [GitHub: aeshamangukiya](https://github.com/aeshamangukiya)
-  
 ---
 
 *Enjoy learning QA and building your portfolio!*
